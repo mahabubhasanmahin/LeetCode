@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0066-plus-one) |
@@ -154,9 +155,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0054-spiral-matrix) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0054-spiral-matrix) |
 | [0068-text-justification](https://github.com/mahabubhasanmahin/LeetCode/tree/master/0068-text-justification) |
 ## Counting
 |  |
